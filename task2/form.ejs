@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Registration</title>
+
+    <!-- Inline Styles -->
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f4f4f4;
+            padding: 40px;
+        }
+        .box {
+            background: white;
+            padding: 20px;
+            width: 350px;
+            margin: auto;
+            border-radius: 6px;
+        }
+        input, button {
+            width: 100%;
+            padding: 8px;
+            margin-top: 10px;
+        }
+        button {
+            background: #007bff;
+            color: white;
+            border: none;
+        }
+        .error {
+            color: red;
+        }
+    </style>
+
+    <!-- Inline JavaScript Validation -->
+    <script>
+        function validateForm() {
+            const name = document.forms["userForm"]["name"].value;
+            const email = document.forms["userForm"]["email"].value;
+            const age = document.forms["userForm"]["age"].value;
+
+            if (name === "" || email === "" || age === "") {
+                alert("All fields are required");
+                return false;
+            }
+
+            if (age < 18) {
+                alert("Age must be 18 or above");
+                return false;
+            }
+
+            return true;
+        }
+    </script>
+</head>
+
+<body>
+    <div class="box">
+        <h3>User Registration</h3>
+
+        <form name="userForm" action="/register" method="POST" onsubmit="return validateForm()">
+            <input type="text" name="name" placeholder="Name">
+            <input type="email" name="email" placeholder="Email">
+            <input type="number" name="age" placeholder="Age">
+            <button type="submit">Register</button>
+        </form>
+    </div>
+</body>
+</html>

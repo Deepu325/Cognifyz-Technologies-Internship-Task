@@ -1,0 +1,16 @@
+{
+  "name": "web-tasks-unified",
+  "version": "1.0.0",
+  "description": "Unified server for all web tasks with authentication",
+  "main": "unified-server.js",
+  "scripts": {
+    "start": "node task3/unified-server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ejs": "^3.1.9",
+    "mongoose": "^8.0.0",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2"
+  }
+}

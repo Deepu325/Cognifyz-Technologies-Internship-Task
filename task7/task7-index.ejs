@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 7 - External API</title>
+    <link rel="stylesheet" href="/task7/static/style.css">
+</head>
+
+<body>
+
+    <div class="weather-card">
+        <h2>Weather Forecast</h2>
+
+        <div class="input-group">
+            <input id="city" type="text" placeholder="Enter city name (e.g. London)"
+                onkeypress="if(event.key === 'Enter') getWeather()">
+            <button onclick="getWeather()">Search</button>
+        </div>
+
+        <div id="output-container">
+            <pre id="output">Results will appear here...</pre>
+        </div>
+    </div>
+
+    <script src="/task7-script.js"></script>
+</body>
+
+</html>

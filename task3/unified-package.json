@@ -1,0 +1,13 @@
+{
+  "name": "web-tasks-unified",
+  "version": "1.0.0",
+  "description": "Unified server for all web tasks",
+  "main": "unified-server.js",
+  "scripts": {
+    "start": "node unified-server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ejs": "^3.1.9"
+  }
+}

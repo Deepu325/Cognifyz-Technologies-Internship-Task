@@ -1,0 +1,13 @@
+{
+    "name": "congnify-task-root",
+    "version": "1.0.0",
+    "description": "Root package for shared dependencies",
+    "private": true,
+    "dependencies": {
+        "bcryptjs": "^3.0.3",
+        "ejs": "^3.1.9",
+        "express": "^4.18.2",
+        "jsonwebtoken": "^9.0.3",
+        "mongoose": "^9.1.2"
+    }
+}

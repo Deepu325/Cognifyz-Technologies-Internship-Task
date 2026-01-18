@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Task 4 - Dynamic Form</title>
+    <link rel="stylesheet" href="/task4/static/style.css">
+</head>
+
+<body>
+
+    <div class="main-container">
+        <nav>
+            <button onclick="showPage('register')" class="nav-btn active">Register</button>
+            <button onclick="showPage('profile')" class="nav-btn">Profile</button>
+        </nav>
+
+        <!-- Registration Page -->
+        <section id="register" class="page active">
+            <h2>User Registration</h2>
+
+            <form onsubmit="return validateForm()">
+                <div class="input-group">
+                    <input type="text" id="name" placeholder="Full Name">
+                </div>
+                <div class="input-group">
+                    <input type="email" id="email" placeholder="Email">
+                </div>
+                <div class="input-group">
+                    <input type="password" id="password" placeholder="Password">
+                </div>
+                <div class="input-group">
+                    <input type="password" id="confirmPassword" placeholder="Confirm Password">
+                </div>
+
+                <div class="status-container">
+                    <p id="passwordStrength"></p>
+                    <p class="error" id="errorMsg"></p>
+                </div>
+
+                <button type="submit" class="submit-btn">Register</button>
+            </form>
+        </section>
+
+        <!-- Profile Page -->
+        <section id="profile" class="page">
+            <h2>Welcome</h2>
+            <div class="profile-card">
+                <p id="profileData">No data yet</p>
+            </div>
+        </section>
+    </div>
+
+    <script src="/task4/static/script.js"></script>
+</body>
+
+</html>
